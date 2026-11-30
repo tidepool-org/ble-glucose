@@ -146,9 +146,9 @@ oxlint@1.94.0:
     "@oxlint/binding-win32-ia32-msvc" "1.94.0"
     "@oxlint/binding-win32-x64-msvc" "1.94.0"
 
-sundial@1.7.7-update-deps-nov26.1:
-  version "1.7.7-update-deps-nov26.1"
-  resolved "https://registry.yarnpkg.com/sundial/-/sundial-1.7.7-update-deps-nov26.1.tgz#358530b6709d8fb93cd7fca919201564da9314c4"
-  integrity sha512-s4CsYB3L4VoGciumCQxiLiSKJ9aDG3hrYohuRrmlwiBiWSc2efeEnjVPZmKW5kOFHx1OV5LX3646w/GXHRRc4w==
+sundial@1.7.7:
+  version "1.7.7"
+  resolved "https://registry.yarnpkg.com/sundial/-/sundial-1.7.7.tgz#74cc54c434a76b420ea4458358691e9c924c9f82"
+  integrity sha512-gUUomAIf0P6mySd7XjEqw+xVdR3NOyI3KODrp1nKhbMhihJ6wbXnzfzHXaR47vk1JGerHsp8yRhVaT4kxB1Ilw==
   dependencies:
     moment-timezone "0.6.6"

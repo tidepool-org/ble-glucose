@@ -1,6 +1,6 @@
 {
   "name": "ble-glucose",
-  "version": "0.10.2",
+  "version": "0.10.3",
   "description": "Reads blood glucose values from Bluetooth LE enabled meters",
   "main": "index.js",
   "scripts": {
@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "bows": "1.7.2",
-    "sundial": "1.7.7-update-deps-nov26.1"
+    "sundial": "1.7.7"
   },
   "packageManager": "yarn@1.22.22+sha1.ac34549e6aa8e7ead463a7407e1c7390f61a6610"
 }
